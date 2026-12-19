@@ -1,0 +1,6 @@
+"PC1","PC2","group","name","condition","Edad","Sexo","Lote","sizeFactor"
+-1.66929838281044,-0.0595666976723533,"Obeso1","AbrahamSimpson","Obeso1",80,"Masculino",1,1
+-1.66929838281044,-0.0595666976723533,"Obeso1","HomerSimpson","Obeso1",40,"Masculino",1,1
+1.34893880870949,-0.194891360681315,"Normopeso","BartSimpson","Normopeso",10,"Masculino",1,1
+0.640956229592235,0.507948685382375,"Normopeso","LisaSimpson","Normopeso",8,"Femenino",1,1
+1.34870172731914,-0.193923929356354,"Normopeso","MaggieSimpson","Normopeso",1,"Femenino",1,1
