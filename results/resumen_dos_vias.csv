@@ -1,0 +1,3 @@
+"criterio","DESeq2","edgeR","ambas"
+"padj < 0.05",9,9,9
+"padj < 0.05 y |log2FC| > 1",2,2,2
