@@ -1,13 +1,15 @@
+<img src="logo.png" width="150">
+
 # 3gen-Simpson-Seq · Grupo 6 · Obeso 1 frente a Normopeso
 
 **Dos métodos, nueve genes, un corte: MC4R en la familia Simpson**
 
-Actividad 2 de *Secuenciación y Ómicas de Próxima Generación* (Máster Universitario en Bioinformática, UNIR).
+Actividad 2 de *Secuenciación y Ómicas de Próxima Generación* (Máster Bioinformática, UNIR).
 Análisis de expresión diferencial por RNA-seq entre **Obeso 1** (Abraham y Homer Simpson) y **Normopeso** (Bart, Lisa y Maggie Simpson) en un panel de 37 genes asociados a obesidad.
 
 > **Premisa:** los FASTQ son ficticios, generados *in silico*. Las secuencias de los genes son reales (RefSeq); los individuos y sus niveles de expresión los fijó el simulador.
 
-Integrantes: Karla Navarro, Kevin Paz, Laura Pérez, María F. Chevalier, Ruberth Rivera, Claudia Gutiérrez.
+Equipo de Estudio: Karla Navarro, Kevin Paz, Laura Pérez, María F. Chevalier, Ruberth Rivera, Claudia Gutiérrez.
 
 Repositorio: https://github.com/MBioInfGrupo6/3gen-simpson-seq · Historial de Galaxy: https://usegalaxy.eu/u/claudiamgutierrezv/h/grupo6-3gen-simpson-seq
 
@@ -17,7 +19,7 @@ DESeq2 y edgeR identifican los **mismos 9 genes** diferencialmente expresados (p
 
 ## Diagrama de flujo
 
-Cada caja es uno de los 8 pasos del flujo del analisis RNA seq.
+Cada caja es uno de los 8 pasos del flujo del Análisis RNA seq.
 
 ```mermaid
 flowchart TD
@@ -46,7 +48,7 @@ flowchart TD
 | Paso 5 · Visualización | RStudio | `scripts/04_figuras.R` (R base) | `figures/` (3 figuras del póster y 1 suplementaria) |
 | Paso 6 · Interpretación biológica | Web | GeneCards, OMIM, PubMed | Tabla gen a gen (en este README) |
 | Paso 7 · Síntesis en póster y código en GitHub | PowerPoint y GitHub | plantilla oficial, editada a mano con las figuras de `figures/` | `poster/Poster_Grupo6_3gen-Simpson-Seq.pptx` y `.pdf` |
-| Paso 8 · Enriquecimiento funcional y rutas (opcional) | RStudio (con internet) | `scripts/03_enriquecimiento_red.R`: Reactome (archivo GMT oficial) y STRING | `results/reactome_*.csv`, `results/string_red_DEG.csv` |
+| Paso 8 · Enriquecimiento funcional y rutas (opcional) | RStudio | `scripts/03_enriquecimiento_red.R`: Reactome (archivo GMT oficial) y STRING | `results/reactome_*.csv`, `results/string_red_DEG.csv` |
 
 Versiones usadas por el grupo: R 4.6.2 con ShortRead 1.70.0, tximport 1.40.0, DESeq2 1.52.0 y edgeR 4.10.7 (`results/sessionInfo.txt`); en Galaxy, Salmon 1.10.3, kallisto 0.48.0 y MultiQC 1.35 (detalle de cada herramienta en el historial de Galaxy).
 
@@ -65,7 +67,7 @@ Versiones usadas por el grupo: R 4.6.2 con ShortRead 1.70.0, tximport 1.40.0, DE
 3. **Descargar** el `quant.sf` de cada persona en `results/salmon/<persona>/` y la tabla *abundance* de kallisto como `results/kallisto/<persona>/abundance.tsv`. kallisto es obligatorio: sin sus cinco tablas el script se detiene y dice cuál falta.
 4. **RStudio:** `source("scripts/02_expresion_diferencial.R")`. Deben salir 9 genes en las dos vías, con LEPR en +1,58 y MC4R en −1,74.
 
-Todo el código del repositorio está en R. Opcionalmente, en RStudio: `source("scripts/04_figuras.R")` regenera las figuras del póster y `source("scripts/03_enriquecimiento_red.R")` repite el Paso 8 (necesita internet).
+Todo el código del repositorio está en R. Opcionalmente, en RStudio: `source("scripts/04_figuras.R")` regenera las figuras del póster y `source("scripts/03_enriquecimiento_red.R")`.
 
 ## Decisiones del análisis
 
