@@ -1,4 +1,4 @@
-<img src="logo.png" width="150">
+<img src="logo Act.png" width="150">
 
 # 3gen-Simpson-Seq · Grupo 6 · Obeso 1 frente a Normopeso
 
