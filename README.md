@@ -132,7 +132,7 @@ Obeso 1 muestra un perfil compatible con una vía leptina–melanocortina altera
 
 | Paso del flujo | Rol o actividad | Responsable |
 | --- | --- | --- |
-| Paso 1 · Datos proporcionados y control de calidad | Preparar los datos, reparar los pares R1/R2 en R y medir la calidad | Karla Navarro |
+| Paso 1 · Datos proporcionados y control de calidad | Preparar los datos, reparar los pares R1/R2 en R y medir la calidad | Karla Maciel Navarro |
 | Paso 2 · Mapeo y cuantificación | Ejecutar en Galaxy el control de calidad, Salmon y kallisto, y descargar los resultados | Claudia Gutiérrez |
 | Paso 3 · Normalización y Paso 4 · Análisis de expresión diferencial por dos vías | Normalizar los conteos y comparar DESeq2 con edgeR | Kevin Paz |
 | Paso 5 · Visualización | Generar las figuras | Laura Pérez |
@@ -145,7 +145,7 @@ Obeso 1 muestra un perfil compatible con una vía leptina–melanocortina altera
 ```
 data/      FASTQ del grupo 6 (fastq/), FASTQ reparados en R (repaired/, los que se subieron a Galaxy) y Design.csv
 ref/       Referencia.fasta y Transcrito_a_Gen.tsv
-scripts/   código de cada paso (todo en R)
+scripts/   En RStudio
 results/   calidad, cuantificaciones, tablas de resultados
 figures/   figuras del póster y suplementaria (calidad, PCA, Salmon frente a kallisto)
 poster/    póster final (PPTX y PDF)
